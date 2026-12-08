@@ -9,7 +9,7 @@
     {
       "name": "readability",
       "description": "日本語の業務資料を、広告・キャッチコピー調を避けた実務の文体と体裁で作成・書き直しするスキル",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Hide Kanaya"
       },
